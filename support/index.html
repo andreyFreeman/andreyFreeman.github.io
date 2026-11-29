@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Support – Andrei Kladov</title>
+    <meta name="description" content="Support and contact for apps by Andrei Kladov.">
+    <link rel="icon" href="/assets/favicon.png">
+    <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="wrap">
+        <a class="brand" href="/">Andrei Kladov</a>
+        <nav class="nav">
+            <a href="/">Apps</a>
+            <a href="/support/" aria-current="page">Support</a>
+            <a href="/privacy/">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="wrap">
+    <h1>Support</h1>
+    <p class="lead">Questions, feedback or found a bug? I'm happy to help.</p>
+
+    <h2>Contact</h2>
+    <p>Email <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a> and mention which app you're writing about.
+        I usually reply within a few days.</p>
+    <p class="muted">For bug reports, please include your macOS version, your Mac model (Apple menu → About This
+        Mac), the app version (app menu → About), and the steps that lead to the problem.</p>
+
+    <h2>Telemetry – common questions</h2>
+
+    <details>
+        <summary>Where is the app window?</summary>
+        <p>Telemetry lives in the menu bar. Click any of its readings to open a detailed panel, then use the window
+            button in the top-right corner of the panel to open the full dashboard. Launching Telemetry again from
+            Finder, Launchpad or Spotlight also opens the window.</p>
+    </details>
+
+    <details>
+        <summary>How do I choose what appears in the menu bar?</summary>
+        <p>Open Settings (Telemetry menu → Settings…, or ⌘,). For each monitor you can turn the monitor on or off and
+            choose whether it shows a menu bar item. You can also change the update interval and appearance there.</p>
+    </details>
+
+    <details>
+        <summary>“Open at Login” asks for approval. Why?</summary>
+        <p>macOS requires you to confirm login items. Turn on Telemetry in System Settings → General → Login Items.
+            Open at Login requires macOS 13 Ventura or later.</p>
+    </details>
+
+    <details>
+        <summary>Why don't I see temperatures or fan speeds?</summary>
+        <p>Telemetry is a sandboxed Mac App Store app and only uses data macOS makes available to such apps.
+            Temperature and fan sensors are not part of that, so they are not shown.</p>
+    </details>
+
+    <details>
+        <summary>Why is a monitor's screen empty?</summary>
+        <p>The monitor is probably turned off in Settings. Use the “Open Settings…” button on that screen to turn it
+            back on. The Storage screen also shows a message when no local volumes are mounted.</p>
+    </details>
+
+    <details>
+        <summary>Does Telemetry send my data anywhere?</summary>
+        <p>No. Telemetry never connects to the internet; everything stays on your Mac. See the
+            <a href="/privacy/">Privacy Policy</a>.</p>
+    </details>
+
+    <details>
+        <summary>How do I quit Telemetry?</summary>
+        <p>Open the window and choose Telemetry → Quit Telemetry (⌘Q), or use the Quit button in Settings.</p>
+    </details>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <span>© 2026 Andrei Kladov · The Netherlands</span>
+        <span><a href="/support/">Support</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Use</a></span>
+    </div>
+</footer>
+</body>
+</html>
