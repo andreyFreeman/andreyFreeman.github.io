@@ -87,6 +87,8 @@ li { margin-bottom: 4px; }
     background: var(--accent); color: #fff; font-weight: 600;
 }
 .button:hover { text-decoration: none; filter: brightness(1.08); }
+.app-store-badge { display: inline-block; line-height: 0; }
+.app-store-badge img { height: 54px; width: auto; }
 .button.disabled { background: var(--border); color: var(--muted); cursor: default; filter: none; }
 
 .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 24px 0; }
