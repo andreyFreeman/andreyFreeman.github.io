@@ -3,76 +3,496 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Makepaint – Draw &amp; Paint on iPad</title>
-    <meta name="description" content="Makepaint is a fast, native drawing and painting app for iPad and Apple Pencil: real brushes, layers, selections, fill and time-lapse.">
+    <title>Makepaint – Free Drawing &amp; Painting App for iPad and iPhone, No Subscription</title>
+    <meta name="description" content="Makepaint is a fast, native drawing and painting app for iPad, iPhone and Apple Pencil. Every brush, tool and export is free. One-time Pro unlock, no subscription, no ads, no account.">
+    <link rel="canonical" href="https://andreyfreeman.github.io/makepaint/">
+    <meta name="apple-itunes-app" content="app-id=6842008598">
+    <meta name="theme-color" content="#0f141d">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Makepaint – Paint like it's real">
+    <meta property="og:description" content="A fast, native painting app for iPad and iPhone. Every brush and tool is free. No subscription, no ads, no account.">
+    <meta property="og:url" content="https://andreyfreeman.github.io/makepaint/">
+    <meta property="og:image" content="https://andreyfreeman.github.io/makepaint/img/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="/assets/favicon.png">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="apple-touch-icon" href="/makepaint/icon.png">
+    <link rel="stylesheet" href="/makepaint/landing.css">
+    <!-- Hidden-until-revealed styles only apply once this class is set, so the page reads fine without JavaScript. -->
+    <script>document.documentElement.classList.add("js");</script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Makepaint",
+        "description": "A fast, native drawing and painting app for iPad, iPhone and Apple Pencil: brushes with pressure and tilt, a brush editor, layers with blend modes and clipping masks, selections, adjustments, time-lapse and layered PSD export.",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "iOS 26, iPadOS 26",
+        "url": "https://andreyfreeman.github.io/makepaint/",
+        "downloadUrl": "https://apps.apple.com/us/app/makepaint/id6842008598",
+        "image": "https://andreyfreeman.github.io/makepaint/icon.png",
+        "screenshot": "https://andreyfreeman.github.io/makepaint/img/ipad-hero.jpg",
+        "author": { "@type": "Person", "name": "Andrei Kladov" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            { "@type": "Question", "name": "Is Makepaint really free?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every brush, every tool, the brush editor and every export format, including layered PSD and time-lapse video, are free. The free version keeps one artwork at a time. Makepaint Pro is a one-time purchase that removes that limit." } },
+            { "@type": "Question", "name": "Is there a subscription?",
+              "acceptedAnswer": { "@type": "Answer", "text": "No. Makepaint Pro is a single one-time purchase, shared with your family through Family Sharing. There are no subscriptions, no ads and no account." } },
+            { "@type": "Question", "name": "Does Makepaint work on iPhone?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Yes. Makepaint is one app for iPad and iPhone, and a Pro purchase covers both. It requires iOS 26 or iPadOS 26 or later." } },
+            { "@type": "Question", "name": "Can I open my Makepaint artwork in Photoshop?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Yes. Makepaint exports layered PSD files that keep layer names, opacity, blend modes and clipping masks, as well as PNG, transparent PNG and JPEG." } },
+            { "@type": "Question", "name": "What data does Makepaint collect?",
+              "acceptedAnswer": { "@type": "Answer", "text": "None. Makepaint collects no data and makes no network connections. Your artworks, brushes and time-lapses stay on your device." } },
+            { "@type": "Question", "name": "How is Makepaint different from Procreate?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Procreate is an excellent, more mature app with features Makepaint does not have, such as animation and text. Makepaint is free to start, is one app for both iPad and iPhone, and is an 18 MB download." } },
+            { "@type": "Question", "name": "Can I import Procreate brushes?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Not yet. You can build your own brushes in the brush editor from any image or from marks you paint on the canvas." } }
+        ]
+    }
+    </script>
 </head>
 <body>
-<header class="site-header">
+<header class="bar">
     <div class="wrap">
-        <a class="brand" href="/">Andrei Kladov</a>
-        <nav class="nav">
-            <a href="/">Apps</a>
-            <a href="/support/">Support</a>
-            <a href="/privacy/">Privacy</a>
+        <a class="brand" href="#top"><img src="/makepaint/icon.png" alt="" width="30" height="30">Makepaint</a>
+        <nav aria-label="Page sections">
+            <a href="#features">Features</a>
+            <a href="#iphone">iPhone</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#compare">Compare</a>
+            <a href="#faq">FAQ</a>
         </nav>
+        <a class="button" href="https://apps.apple.com/us/app/makepaint/id6842008598">Get the app</a>
     </div>
 </header>
 
-<main class="wrap">
-    <div class="hero">
-        <img src="/makepaint/icon.png" alt="Makepaint app icon" style="border-radius: 22%">
-        <div>
-            <h1>Makepaint</h1>
-            <p>Draw and paint on iPad, made for Apple Pencil.</p>
+<main id="top">
+    <section class="hero center">
+        <div class="wrap">
+            <h1>Paint like it's
+                <span class="real">real.
+                    <svg viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="stroke-gradient" x1="0" x2="1" y1="0" y2="0">
+                                <stop offset="0" stop-color="#f0595e"/><stop offset="1" stop-color="#ffb347"/>
+                            </linearGradient>
+                        </defs>
+                        <path pathLength="1" d="M6 20 C 60 6, 110 26, 160 14 S 250 8, 294 16"/>
+                    </svg>
+                </span>
+            </h1>
+            <p class="lead">A fast, native painting app for iPad and iPhone. Every brush, every tool and every export is free.</p>
+            <div class="cta">
+                <!-- Apple's official badge (marketing tools), kept unaltered and hosted here. -->
+                <a class="badge" href="https://apps.apple.com/us/app/makepaint/id6842008598">
+                    <img src="/makepaint/app-store-badge.svg" alt="Download Makepaint on the App Store" width="168" height="56">
+                </a>
+                <p class="note"><strong>Free to start</strong>One-time Pro. No subscription.</p>
+            </div>
+            <ul class="chips">
+                <li>No subscription</li>
+                <li>No ads</li>
+                <li>No account</li>
+                <li>No data collected</li>
+                <li>18 MB</li>
+            </ul>
+            <div class="hero-stage">
+                <div class="device" id="hero-device">
+                    <img src="/makepaint/img/ipad-hero.jpg" width="1800" height="1349" fetchpriority="high"
+                         alt="Makepaint on iPad: a painted red apple on the canvas, with the brush tools and side sliders around it">
+                </div>
+            </div>
         </div>
-    </div>
+    </section>
 
-    <!-- Apple's official badge (marketing tools), kept unaltered and hosted here. -->
-    <a class="app-store-badge" href="https://apps.apple.com/us/app/makepaint/id6842008598">
-        <img src="/makepaint/app-store-badge.svg" alt="Download on the App Store" height="54">
-    </a>
+    <section class="story alt" id="story">
+        <div class="story-sticky">
+            <div class="wrap story-inner">
+                <div class="device">
+                    <div class="story-screens">
+                        <img class="on" src="/makepaint/img/ipad-preview.jpg" width="1800" height="1349" loading="lazy"
+                             alt="Pencil hatching up close in Makepaint, with the artwork preview showing the whole apple sketch">
+                        <img src="/makepaint/img/ipad-export.jpg" width="1800" height="1349" loading="lazy"
+                             alt="Clean ink line art of the apple in Makepaint">
+                        <img src="/makepaint/img/ipad-layers.jpg" width="1800" height="1349" loading="lazy"
+                             alt="The finished apple painting in Makepaint, with its layers listed">
+                    </div>
+                </div>
+                <div>
+                    <p class="eyebrow">One app, the whole way</p>
+                    <h2>From first sketch to finished piece</h2>
+                    <ol class="story-steps">
+                        <li class="on"><h3>Sketch</h3><p>Pencil and charcoal with real paper grain. Press for darker, tilt to shade with the side.</p></li>
+                        <li><h3>Ink</h3><p>Smoothing steadies your line, tapers finish it, and holding still snaps a stroke into a clean shape.</p></li>
+                        <li><h3>Paint</h3><p>Build color in layers with clipping masks, alpha lock and 26 blend modes.</p></li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <p style="margin-top:28px">Makepaint is a complete painting studio in a tiny, native app. Sketch, ink and paint
-        with brushes that respond to pressure and tilt, build your piece in layers, and watch it come together in a
-        time-lapse. No account, no ads, no subscription.</p>
+    <section id="features">
+        <div class="wrap">
+            <div class="features-head center reveal">
+                <p class="eyebrow">Features</p>
+                <h2>A complete studio. Nothing locked.</h2>
+                <p class="lead gap">Everything below is in the free version.</p>
+            </div>
 
-    <div class="features">
-        <div class="feature"><h3>Brushes</h3><p>Pencils, inks, markers, paint and texture brushes that follow pressure, tilt and the Pencil's angle. Edit any brush or make your own.</p></div>
-        <div class="feature"><h3>Layers</h3><p>26 blend modes, opacity, clipping masks, alpha lock, merge, lock and more.</p></div>
-        <div class="feature"><h3>Smudge &amp; erase</h3><p>Blend colors like a finger on wet paint; erase with any brush.</p></div>
-        <div class="feature"><h3>Select &amp; transform</h3><p>Freehand, rectangle and ellipse selections. Move, scale, rotate, distort and warp.</p></div>
-        <div class="feature"><h3>Fill</h3><p>Tap to fill, then slide to fill more or less. Stops at line art on any layer.</p></div>
-        <div class="feature"><h3>Color &amp; adjustments</h3><p>Color square, sliders and harmonies, an eyedropper and recent colors. Hue, saturation, brightness and blur.</p></div>
-        <div class="feature"><h3>Time-lapse</h3><p>Every change is recorded. Replay it, or export the full length or a 30-second clip.</p></div>
-        <div class="feature"><h3>Copy &amp; paste</h3><p>Paste or drag in photos and images as new layers; copy your work out to other apps.</p></div>
-    </div>
+            <div class="feature-list">
+            <div class="feature reveal">
+                <div class="feature-text">
+                    <h3>Brushes that respond to your hand</h3>
+                    <p>15 brushes for sketching, inking, painting and texture, each with its own character.</p>
+                    <ul>
+                        <li>Pressure, tilt and barrel roll on Apple Pencil</li>
+                        <li>Paper grain, tapers, scatter and smoothing</li>
+                        <li>Hover shows the mark before you make it</li>
+                        <li>Erase and smudge with any brush</li>
+                    </ul>
+                </div>
+                <div class="device"><img src="/makepaint/img/ipad-brushes.jpg" width="1800" height="1349" loading="lazy"
+                     alt="The Makepaint brush library: pencil, charcoal, ink, marker, paint and texture brushes with stroke previews"></div>
+            </div>
 
-    <h2>Details</h2>
-    <ul>
-        <li>Pressure, tilt and barrel roll on Apple Pencil, with a hover preview of your brush; finger drawing too.</li>
-        <li>Large canvases in sRGB or Display P3, with up to 100 steps of undo.</li>
-        <li>Export as PNG (with or without the background) or JPEG, keeping the canvas orientation.</li>
-        <li>Keyboard shortcuts for undo, redo, copy, cut and paste.</li>
-        <li>Your artworks save automatically as you draw.</li>
-        <li>Light and dark appearance, Dynamic Type, keyboard-friendly.</li>
-        <li>Built for iPad with Metal. Requires iPadOS 26 or later.</li>
-    </ul>
+            <div class="feature reveal">
+                <div class="feature-text">
+                    <h3>Design your own brushes</h3>
+                    <p>A full brush editor with a live test pad that paints with the real engine.</p>
+                    <ul>
+                        <li>Turn any image, or marks from your canvas, into a brush tip</li>
+                        <li>Shape, grain, spacing, flow, jitter and taper</li>
+                        <li>Pressure and tilt response for size and opacity</li>
+                    </ul>
+                </div>
+                <div class="device"><img src="/makepaint/img/ipad-brush-editor.jpg" width="1800" height="1349" loading="lazy"
+                     alt="The Makepaint brush editor with tip shapes, stroke settings and a test pad showing a sample stroke"></div>
+            </div>
 
-    <div class="callout">
-        <strong>Private by design.</strong> Makepaint collects no data and never connects to the internet. Your
-        artworks, brushes and time-lapses stay on your iPad. Read the <a href="/privacy/">Privacy Policy</a>.
-    </div>
+            <div class="feature reveal">
+                <div class="feature-text">
+                    <h3>Layers that work the way you think</h3>
+                    <p>Keep sketch, line art, color and shading apart, and change your mind at any point.</p>
+                    <ul>
+                        <li>26 blend modes and per-layer opacity</li>
+                        <li>Clipping masks, alpha lock and layer lock</li>
+                        <li>Merge, duplicate, flip and select a layer's content</li>
+                    </ul>
+                </div>
+                <div class="device"><img src="/makepaint/img/ipad-layers.jpg" width="1800" height="1349" loading="lazy"
+                     alt="The Makepaint layers panel listing line, shadow, highlight and color layers beside the painting"></div>
+            </div>
 
-    <p>Need help? Visit <a href="/support/">Support</a> or email <a href="mailto:andrei.a.kladov@gmail.com">andrei.a.kladov@gmail.com</a>.</p>
+            <div class="feature reveal">
+                <div class="feature-text">
+                    <h3>Color, your way</h3>
+                    <p>Three pickers in one floating panel that stays where you put it.</p>
+                    <ul>
+                        <li>Color square, HSB and RGB sliders, hex</li>
+                        <li>Harmonies: complementary, analogous, triadic, split</li>
+                        <li>Hold a finger on the canvas to pick a color</li>
+                    </ul>
+                </div>
+                <div class="device"><img src="/makepaint/img/ipad-color.jpg" width="1800" height="1349" loading="lazy"
+                     alt="The Makepaint color panel with a color square, hue slider and recent colors"></div>
+            </div>
+
+            <div class="feature reveal">
+                <div class="feature-text">
+                    <h3>Select, move, warp</h3>
+                    <p>Lasso what you need and reshape it without redrawing.</p>
+                    <ul>
+                        <li>Freehand, rectangle and ellipse selections</li>
+                        <li>Freeform, uniform, distort and warp transforms</li>
+                        <li>Copy or move a selection to a new layer; paste and drop images in</li>
+                    </ul>
+                </div>
+                <div class="device"><img src="/makepaint/img/ipad-transform.jpg" width="1800" height="1349" loading="lazy"
+                     alt="Transforming the apple in Makepaint with a grid and handles"></div>
+            </div>
+
+            <div class="feature reveal">
+                <div class="feature-text">
+                    <h3>Adjust live</h3>
+                    <p>Shift colors and soften edges while you watch, on a whole layer or inside a selection.</p>
+                    <ul>
+                        <li>Hue, saturation and brightness</li>
+                        <li>Gaussian blur</li>
+                        <li>One-tap fill that stops at your line art</li>
+                    </ul>
+                </div>
+                <div class="device"><img src="/makepaint/img/ipad-adjustments.jpg" width="1800" height="1349" loading="lazy"
+                     alt="Hue, saturation and brightness sliders in Makepaint turning the red apple green and orange"></div>
+            </div>
+
+            <div class="feature reveal">
+                <div class="feature-text">
+                    <h3>Every stroke, replayed</h3>
+                    <p>Makepaint records a time-lapse of your artwork as you paint. Share the process, not just the result.</p>
+                    <ul>
+                        <li>Export the full time-lapse or a 30-second clip</li>
+                        <li>PNG, transparent PNG and JPEG</li>
+                        <li>Layered PSD with blend modes and clipping masks</li>
+                    </ul>
+                </div>
+                <div class="device"><img src="/makepaint/img/ipad-export.jpg" width="1800" height="1349" loading="lazy"
+                     alt="The Makepaint export menu with image and time-lapse options"></div>
+            </div>
+            </div>
+
+            <div class="grid reveal">
+                <div class="cell"><h3>QuickShape</h3><p>Hold at the end of a stroke to snap it into a line, ellipse or polygon.</p></div>
+                <div class="cell"><h3>Artwork preview</h3><p>A floating navigator shows the whole piece while you work zoomed in.</p></div>
+                <div class="cell"><h3>Left-handed layout</h3><p>Move the tools to the other side with one switch.</p></div>
+                <div class="cell"><h3>Keyboard and menu bar</h3><p>Shortcuts for tools, layers, undo and transform on iPad.</p></div>
+                <div class="cell"><h3>Autosave</h3><p>Your work is saved as you draw, with up to 100 steps of undo.</p></div>
+                <div class="cell"><h3>Artwork files</h3><p>Export a whole artwork, layers and time-lapse included, as one file to back up or move.</p></div>
+                <div class="cell"><h3>Display P3</h3><p>Large canvases in sRGB or wide color.</p></div>
+                <div class="cell"><h3>Light and dark</h3><p>Follows your system appearance, or pick one.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pocket alt center" id="iphone">
+        <div class="wrap">
+            <p class="eyebrow reveal">iPhone and iPad</p>
+            <h2 class="reveal">The same studio in your pocket</h2>
+            <p class="lead gap reveal">One app for iPad and iPhone. The layout follows the space it has, so it works folded, unfolded, in Split View and in a Stage Manager window.</p>
+            <div class="phones reveal">
+                <div class="device phone"><img src="/makepaint/img/iphone-brushes.jpg" width="660" height="1434" loading="lazy" alt="The brush library in Makepaint on iPhone"></div>
+                <div class="device phone"><img src="/makepaint/img/iphone-layers.jpg" width="660" height="1434" loading="lazy" alt="Layers over an apple painting in Makepaint on iPhone"></div>
+                <div class="device phone"><img src="/makepaint/img/iphone-color.jpg" width="660" height="1434" loading="lazy" alt="The color picker in Makepaint on iPhone"></div>
+                <div class="device duo"><img src="/makepaint/img/duo-layers.jpg" width="1100" height="1564" loading="lazy" alt="Makepaint on an unfolded iPhone Duo with the layers panel open"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="center" id="pricing">
+        <div class="wrap">
+            <p class="eyebrow reveal">Pricing</p>
+            <h2 class="reveal">Pay once, or not at all</h2>
+            <p class="lead gap reveal">The free version isn't a trial. It's the whole app, for one artwork at a time.</p>
+            <div class="plans reveal">
+                <div class="plan">
+                    <h3>Free</h3>
+                    <p class="price">$0</p>
+                    <ul>
+                        <li>Every brush and the brush editor</li>
+                        <li>Every tool, layer feature and adjustment</li>
+                        <li>PNG, JPEG and layered PSD export</li>
+                        <li>Time-lapse replay and export</li>
+                        <li>One artwork at a time</li>
+                    </ul>
+                </div>
+                <div class="plan pro">
+                    <h3>Makepaint Pro</h3>
+                    <p class="price">$4.99 <small>once</small></p>
+                    <ul>
+                        <li>Unlimited artworks</li>
+                        <li>Folders, duplicate and multi-select</li>
+                        <li>Import artwork files</li>
+                        <li>Covers iPad and iPhone</li>
+                        <li>Shared through Family Sharing</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="fine reveal">US price; it varies by country. Bought Makepaint before it went free? You already have Pro.</p>
+        </div>
+    </section>
+
+    <section class="alt" id="compare">
+        <div class="wrap">
+            <div class="center reveal">
+                <p class="eyebrow">Compare</p>
+                <h2>Makepaint and other painting apps</h2>
+                <p class="lead gap">What it costs to paint, and what each app's App Store privacy label says.</p>
+            </div>
+            <div class="table-scroll reveal">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col"></th>
+                            <th scope="col" class="us">Makepaint</th>
+                            <th scope="col">Procreate</th>
+                            <th scope="col">Clip Studio Paint</th>
+                            <th scope="col">Adobe Fresco</th>
+                            <th scope="col">ibis Paint X</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Price to start</th>
+                            <td class="us">Free</td>
+                            <td>$12.99</td>
+                            <td>Free download</td>
+                            <td>Free</td>
+                            <td>Free, with ads</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Paid upgrades</th>
+                            <td class="us">Pro, $4.99 once</td>
+                            <td>None</td>
+                            <td>Plans from $4.89 a month; a plan is required to save and export on iPad</td>
+                            <td>Optional bundles with Photoshop on iPad, from $7.99</td>
+                            <td>Ad removal $15.99; membership $2.99 a month</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Subscription</th>
+                            <td class="us">No</td>
+                            <td>No</td>
+                            <td>Yes</td>
+                            <td>Optional</td>
+                            <td>Optional</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">iPhone</th>
+                            <td class="us">Yes, same app and purchase</td>
+                            <td>Separate app (Procreate Pocket)</td>
+                            <td>Separate app</td>
+                            <td>Yes, same app</td>
+                            <td>Yes, same app</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">App Store privacy label</th>
+                            <td class="us">Data not collected</td>
+                            <td>Data not collected</td>
+                            <td>Data used to track you; data not linked to you</td>
+                            <td>Data used to track you; data linked to you</td>
+                            <td>Data used to track you; data linked to you</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="fine reveal">From each app's US App Store listing on 14 December 2026; prices and plans change. These are all capable apps, and several
+                offer things Makepaint doesn't, such as animation and text. Procreate, Clip Studio Paint, Adobe Fresco, Photoshop and ibis Paint
+                are trademarks of their respective owners; Makepaint is not affiliated with them.</p>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="center reveal">
+                <p class="eyebrow">FAQ</p>
+                <h2>Questions</h2>
+            </div>
+            <div class="faq reveal">
+                <details open>
+                    <summary>Is Makepaint really free?</summary>
+                    <p>Yes. Every brush, every tool, the brush editor and every export format, including layered PSD and time-lapse video, are free.
+                        The free version keeps one artwork at a time. Makepaint Pro is a one-time purchase that removes that limit.</p>
+                </details>
+                <details>
+                    <summary>Is there a subscription?</summary>
+                    <p>No. Makepaint Pro is a single one-time purchase, shared with your family through Family Sharing. There are no subscriptions, no ads and no account.</p>
+                </details>
+                <details>
+                    <summary>Does it work on iPhone?</summary>
+                    <p>Yes. Makepaint is one app for iPad and iPhone, and a Pro purchase covers both. It needs iOS 26 or iPadOS 26 or later.
+                        On iPad it's made for Apple Pencil; on iPhone you paint with your finger.</p>
+                </details>
+                <details>
+                    <summary>Can I open my artwork in Photoshop?</summary>
+                    <p>Yes. Export a layered PSD that keeps layer names, opacity, blend modes and clipping masks. PNG, transparent PNG and JPEG are there too.</p>
+                </details>
+                <details>
+                    <summary>What data does Makepaint collect?</summary>
+                    <p>None. Makepaint collects no data and makes no network connections. Your artworks, brushes and time-lapses stay on your device.
+                        See the <a href="/privacy/">Privacy Policy</a>.</p>
+                </details>
+                <details>
+                    <summary>How is it different from Procreate?</summary>
+                    <p>Procreate is an excellent, more mature app with features Makepaint doesn't have, such as animation and text.
+                        Makepaint is free to start, is one app for both iPad and iPhone, and is an 18 MB download.</p>
+                </details>
+                <details>
+                    <summary>Can I import Procreate brushes?</summary>
+                    <p>Not yet. You can build your own in the brush editor from any image, or from marks you paint on the canvas.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="closing">
+        <div class="wrap reveal">
+            <img class="icon" src="/makepaint/icon.png" alt="Makepaint app icon" width="96" height="96" loading="lazy">
+            <h2>Start painting today</h2>
+            <p class="lead gap">Free on the App Store for iPad and iPhone.</p>
+            <div class="cta">
+                <a class="badge" href="https://apps.apple.com/us/app/makepaint/id6842008598">
+                    <img src="/makepaint/app-store-badge.svg" alt="Download Makepaint on the App Store" width="168" height="56">
+                </a>
+            </div>
+        </div>
+    </section>
 </main>
 
-<footer class="site-footer">
+<footer>
     <div class="wrap">
-        <span>© 2026 Andrei Kladov · The Netherlands</span>
-        <span><a href="/support/">Support</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Use</a></span>
+        <span>© 2026 Andrei Kladov · The Netherlands · <a href="mailto:andrei.a.kladov@gmail.com">andrei.a.kladov@gmail.com</a></span>
+        <span><a href="/">All apps</a> · <a href="/support/">Support</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Use</a></span>
     </div>
 </footer>
+
+<script>
+(function () {
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    // Sections fade up as they come into view.
+    var reveals = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window && !reduced) {
+        var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) { entry.target.classList.add("in"); observer.unobserve(entry.target); }
+            });
+        }, { rootMargin: "0px 0px -8% 0px" });
+        reveals.forEach(function (element) { observer.observe(element); });
+    } else {
+        reveals.forEach(function (element) { element.classList.add("in"); });
+    }
+
+    // The hero iPad starts tilted back and stands up as the page scrolls; the story's iPad steps through its
+    // three screens while its section is pinned.
+    var heroDevice = document.getElementById("hero-device");
+    var story = document.getElementById("story");
+    var screens = story.querySelectorAll(".story-screens img");
+    var steps = story.querySelectorAll(".story-steps li");
+    var shownStep = 0;
+    var queued = false;
+
+    function update() {
+        queued = false;
+        if (!reduced) {
+            var tilt = 1 - Math.min(Math.max(window.scrollY / 420, 0), 1);
+            heroDevice.style.setProperty("--tilt", tilt.toFixed(3));
+        }
+        var rect = story.getBoundingClientRect();
+        var travel = rect.height - window.innerHeight;
+        var progress = travel > 0 ? Math.min(Math.max(-rect.top / travel, 0), 1) : 0;
+        var step = Math.min(steps.length - 1, Math.floor(progress * steps.length));
+        if (step !== shownStep) {
+            shownStep = step;
+            for (var i = 0; i < steps.length; i++) {
+                steps[i].classList.toggle("on", i === step);
+                screens[i].classList.toggle("on", i === step);
+            }
+        }
+    }
+    function queue() {
+        if (!queued) { queued = true; requestAnimationFrame(update); }
+    }
+    window.addEventListener("scroll", queue, { passive: true });
+    window.addEventListener("resize", queue);
+    update();
+})();
+</script>
 </body>
 </html>

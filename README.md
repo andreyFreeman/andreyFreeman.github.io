@@ -8,10 +8,10 @@ Developer website for apps by Andrei Kladov — served by GitHub Pages at https:
 | Support | `/support/` | App Store **Support URL** (all apps) |
 | Privacy Policy | `/privacy/` | App Store **Privacy Policy URL** (all apps) |
 | Terms of Use | `/terms/` | Linked from apps/listings; apps use Apple's Standard EULA |
-| Makepaint | `/makepaint/` | App Store **Marketing URL** for Makepaint (iPad) |
+| Makepaint | `/makepaint/` | App Store **Marketing URL** for Makepaint: a landing page with its own stylesheet (`makepaint/landing.css`), images in `makepaint/img/`; the comparison table's facts are dated in its footnote |
 | Telemetry | `/telemetry/` | App Store **Marketing URL** for Telemetry |
 
-Plain HTML + one stylesheet (`assets/style.css`), no build step.
+Plain HTML + one stylesheet (`assets/style.css`), no build step. `sitemap.xml` lists every page: add new ones there.
 
 ## Adding an app
 1. Copy `telemetry/` to `<app>/`, update the text and `icon.png`.
